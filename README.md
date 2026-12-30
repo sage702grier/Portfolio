@@ -1,33 +1,29 @@
 # Portfolio
 
-A collection of research, design, and software projects. This repository includes an academic research report and a decision-flow diagram, plus a linked software project.
+A collection of academic research, visual diagrams, and software projects.
 
-## Featured projects
+## Featured work
 
-### Market viability of medical outbound tourism from East Africa to Thailand
+### Medical outbound tourism research
 
-An academic research project examining the viability of medical travel from East Africa to Thailand.
+Research on the market viability of medical outbound tourism from East Africa to Thailand.
 
-- [Read the final report](./IBM499_Final%20Report_2111090015_Lennox%202.docx)
+- [View the final report](./IBM499_Final%20Report_2111090015_Lennox%202.docx)
 
-### The Luo Odyssey — interactive cultural history
+### Luo Odyssey
 
-An interactive web experience exploring Luo history and culture through migration, music, and philosophy. Built with React, TypeScript, Vite, and Framer Motion.
+An interactive cultural experience about Luo migration, music, and philosophy.
 
-- [View the project repository](https://github.com/sage702grier/History-of-the-Luo)
-- [Open the project README](https://github.com/sage702grier/History-of-the-Luo/blob/main/README.md)
+- [Explore the project](https://github.com/sage702grier/History-of-the-Luo)
+- Built with React, TypeScript, Vite, and Framer Motion
 
 ### Swimming decision diagram
 
-A visual decision diagram included among the portfolio materials.
+A visual decision-flow diagram.
 
 - [View the diagram](./swimming%20decision.drawio)
 
-## Repository contents
-
-- `IBM499_Final Report_2111090015_Lennox 2.docx` — research report
-- `swimming decision.drawio` — decision diagram source file
-
 ## Contact
 
-For questions or collaboration, reach out through [my GitHub profile](https://github.com/sage702grier).
+- GitHub: [sage702grier](https://github.com/sage702grier)
+- Email: lennoxpatterson702@gmail.com
